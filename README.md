@@ -8,6 +8,13 @@ A Python-based analytical dashboard that compares macroeconomic performance acro
 
 The objective is to enable structured cross-country comparison and surface macroeconomic patterns, vulnerabilities, and policy environments through data rather than narrative alone.
 
+## Results at a Glance
+
+![Inflation by country](assets/inflation_by_country.svg)
+
+- The dataset covers **9 economies from 2010 to 2023** across growth, inflation, rates, debt, external balances and FX
+- Turkey's inflation spike (above 70% in 2022) stands apart from the 2021–23 global inflation wave seen in Brazil, the US and Japan
+
 ## Problem Context
 
 Macroeconomic performance is often discussed qualitatively, but meaningful comparison requires standardized indicators and a consistent analytical approach. Growth, inflation, fiscal balances, external accounts, and sovereign yields interact in ways that determine resilience, policy space, and sovereign creditworthiness.
