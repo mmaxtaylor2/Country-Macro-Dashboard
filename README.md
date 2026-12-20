@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas, Plotly) · Streamlit · IMF and World Bank data · macro indicator analysis
 
+**Keywords:** Macroeconomic analysis · Country risk · Data visualization · Dashboard development · Economic indicators
+
 **[Live app](https://country-macro-dashboard-mcd67k2eaasrakzj2rcwpg.streamlit.app)**
 
 I wanted one place to compare growth, inflation, rates, debt, external balances and FX across countries without pulling up five different databases. The dashboard covers 9 economies from 2010 to 2023 and sorts each one into a macro "regime."
