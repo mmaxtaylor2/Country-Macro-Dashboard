@@ -1,8 +1,6 @@
 # Country Macro Dashboard
 
-**Skills:** Python (pandas, Plotly) · Streamlit · IMF and World Bank data · macro indicator analysis
-
-**Keywords:** Macroeconomic analysis · Country risk · Data visualization · Dashboard development · Economic indicators
+**Skills:** Python (pandas, Plotly) · Streamlit · IMF and World Bank data · macro indicator analysis · macroeconomic analysis · country risk · data visualization
 
 **[Live app](https://country-macro-dashboard-mcd67k2eaasrakzj2rcwpg.streamlit.app)**
 
